@@ -1,0 +1,10 @@
+pyTelegramBotAPI
+requests
+beautifulsoup4
+lxml
+deep-translator
+transformers
+torch
+accelerate
+language-tool-python
+python-dotenv
